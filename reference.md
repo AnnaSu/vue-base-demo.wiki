@@ -19,16 +19,20 @@
   * https://github.com/AnnaSu/vue-base-demo
 
 * 個人網站 - 範例 1 - 改變顯示文字
-  * http://jsbin.com/gakuwop/2/edit?html,js,output
+  * 練習：http://jsbin.com/xaqubag/1/edit?html,output
+  * 完成：http://jsbin.com/xaqubag/4/edit?html,js,output
 
 * 個人網站 - 範例 2 - 替換圖片來源
-  * http://jsbin.com/foqoco/1/edit?html,js,output
+  * 練習：http://jsbin.com/sagoviq/1/edit?html,js,output
+  * 完成：http://jsbin.com/sagoviq/3/edit?html,js,output
 
 * 個人網站 - 範例 3 - 資料列表
-  * http://jsbin.com/xapupib/1/edit?html,js,output
+  * 練習：http://jsbin.com/jolicu/1/edit?html,js,output
+  * 完成：http://jsbin.com/jolicu/3/edit?html,js,output
 
 * 個人網站 - 範例 4 - 基本表單輸入
-  * https://www.youtube.com/watch?v=WSJksNkXUm4
+  * 練習：http://jsbin.com/qexaguv/1/edit?html,js,output
+  * 完成：http://jsbin.com/qexaguv/2/edit?html,js,output
 
 * 個人網站 - 補充範例 1
   * http://jsbin.com/cehiduc/edit?html,js,output
